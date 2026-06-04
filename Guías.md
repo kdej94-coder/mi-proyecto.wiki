@@ -5,7 +5,6 @@ Instalación y Configuración
 Clona este repositorio en tu computadora local:
 bash
 
-git clone https://github.com/TU_USUARIO/mi-proyecto.git
 Entra a la carpeta del proyecto:
 bash
 
