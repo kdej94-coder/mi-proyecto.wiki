@@ -1,0 +1,3 @@
+Sistema de Administración de Citas IMSS es una aplicación de consola desarrollada en Java enfocada en la gestión básica de un consultorio médico. Su propósito principal es automatizar y llevar un registro confiable de los Doctores, los Pacientes y las Citas Médicas.
+
+El sistema es interactivo y seguro. Cuenta con un módulo de autenticación (Login) para administradores y una base de datos local basada en archivos de texto (CSV). Está diseñado para ser a prueba de errores, manejando las excepciones de captura de datos y evitando que existan dos citas a la misma hora con el mismo doctor (conflictos de horario).
